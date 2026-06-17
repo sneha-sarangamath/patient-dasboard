@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Patient Dashboard</title>
+
+  <!-- Chart.js library -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body style="margin:0; font-family:Arial;">
+
+<div style="display:flex; height:100vh;">
+
+  <!-- LEFT SIDEBAR -->
+  <div id="patient-list"
+       style="width:30%; background:#f5f7fb; padding:15px; overflow-y:auto; border-right:1px solid #ddd;">
+    Loading patients...
+  </div>
+
+  <!-- RIGHT DASHBOARD -->
+  <div id="patient-dashboard"
+       style="width:70%; padding:20px; overflow-y:auto;">
+    Select a patient
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
